@@ -146,7 +146,7 @@ class RestAPI:
 
         try:
             async with self._session.post(
-                url, headers=headers, data=request_data, ssl=False
+                url, headers=headers, data=request_data, ssl=True
             ) as response:
                 _LOGGER.debug(f"Status of {url}: {response.status}")
 
@@ -173,7 +173,7 @@ class RestAPI:
         result = None
 
         try:
-            async with self._session.get(url, headers=headers, ssl=False) as response:
+            async with self._session.get(url, headers=headers, ssl=True) as response:
                 _LOGGER.debug(f"Status of {url}: {response.status}")
 
                 response.raise_for_status()

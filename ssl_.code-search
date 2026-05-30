@@ -1,0 +1,13 @@
+# Query: ssl=
+# ContextLines: 1
+
+2 results - 1 file
+
+custom_components/mydolphin_plus/managers/rest_api.py:
+  148              async with self._session.post(
+  149:                 url, headers=headers, data=request_data, ssl=True
+  150              ) as response:
+
+  175          try:
+  176:             async with self._session.get(url, headers=headers, ssl=True) as response:
+  177                  _LOGGER.debug(f"Status of {url}: {response.status}")
